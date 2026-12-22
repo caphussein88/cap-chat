@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Cap Chat",
+    "slug": "cap-chat",
+    "version": "1.0.0",
+    "scheme": "capchat",
+    "plugins": ["expo-router"],
+    "android": {
+      "package": "com.caphussein88.capchat"
+    },
+    "ios": {
+      "bundleIdentifier": "com.caphussein88.capchat"
+    }
+  }
+}
